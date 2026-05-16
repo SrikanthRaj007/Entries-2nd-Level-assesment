@@ -92,8 +92,8 @@
         }
         
         .add-btn {
-            background: lightgreen;
-            color: white;
+            background: skyblue;
+            color: black;
             border: none;
             padding: 10px 20px;
             border-radius: 5px;
@@ -122,7 +122,7 @@
         th {
             padding: 15px;
             text-align: left;
-            color: #555;
+            color: black;
             font-weight: 600;
             border-bottom: 2px solid #e0e0e0;
         }
@@ -153,16 +153,17 @@
         
         .btn-edit {
             background: skyblue;
-            color: white;
+            color: black;
         }
         
         .btn-edit:hover {
-            background: pink;
+            background: green;
+            color: black;
         }
         
         .btn-delete {
-            background: #f44336;
-            color: white;
+            background: #ee6f66;
+            color: black
         }
         
         .btn-delete:hover {
@@ -263,7 +264,7 @@
                     <td><span class="status active">Active</span></td>
                     <td>
                         <div class="actions">
-                            <button class="btn btn-view" onclick="alert('Viewing details for John Doe')">View <a href="user1.html">Login</a></button>
+                            <button class="btn btn-view" onclick="alert('Viewing details for John Doe')">View <a href="user1.html"></a></button>
                             <button class="btn btn-edit" onclick="alert('Edit form for John Doe')">Edit</button>
                             <button class="btn btn-delete" onclick="alert('Delete John Doe?')">Delete</button>
                         </div>
@@ -334,7 +335,7 @@
     </div>
     
     <footer>
-        <p>&copy; 2026 Employee Management System. All rights reserved.</p>
+        <p>&copy;2026 Employee Management System. All the rights are reserved.</p>
     </footer>
     
     <script>
@@ -343,6 +344,9 @@
             {
                 window.location.href = 'login.html';
             }
+        }
+        function handleView(employeeName) {
+            alert('Viewing details for ' + employeeName);
         }
     </script>
 </body>
